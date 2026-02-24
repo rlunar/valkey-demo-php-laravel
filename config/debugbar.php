@@ -126,7 +126,7 @@ return [
      */
 
     'capture_ajax' => env('DEBUGBAR_CAPTURE_AJAX', true),
-    'add_ajax_timing' => env('DEBUGBAR_ADD_AJAX_TIMING', false),
+    'add_ajax_timing' => env('DEBUGBAR_ADD_AJAX_TIMING', true),
     'ajax_handler_auto_show' => env('DEBUGBAR_AJAX_HANDLER_AUTO_SHOW', true),
     'ajax_handler_enable_tab' => env('DEBUGBAR_AJAX_HANDLER_ENABLE_TAB', true),
     'defer_datasets' => env('DEBUGBAR_DEFER_DATASETS', false),
@@ -228,7 +228,7 @@ return [
             'timeline'          => env('DEBUGBAR_OPTIONS_DB_TIMELINE', false),  // Add the queries to the timeline
             'duration_background'  => env('DEBUGBAR_OPTIONS_DB_DURATION_BACKGROUND', true),   // Show shaded background on each query relative to how long it took to execute.
             'explain' => [                 // Show EXPLAIN output on queries
-                'enabled' => env('DEBUGBAR_OPTIONS_DB_EXPLAIN_ENABLED', false),
+                'enabled' => env('DEBUGBAR_OPTIONS_DB_EXPLAIN_ENABLED', true),
             ],
             'hints'             => env('DEBUGBAR_OPTIONS_DB_HINTS', false),          // Show hints for common mistakes
             'show_copy'         => env('DEBUGBAR_OPTIONS_DB_SHOW_COPY', true),       // Show copy button next to the query,
