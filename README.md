@@ -99,6 +99,36 @@ A modern, responsive blog application built with Laravel 10 and Bootstrap 5. Thi
    ```bash
    cp .env.example .env
    ```
+   
+    Create a database and update the connection details in `.env`.
+    
+    ```sql
+   CREATE DATABASE IF NOT EXISTS reinvent_opn406;
+    ```
+   
+    Create a user and grant permissions to the database.
+
+    ```sql
+   CREATE USER IF NOT EXISTS 'opn406_user'@'localhost' IDENTIFIED BY 'opn406_password';
+    ```
+   
+    Grant permissions to the user.
+
+    ```sql
+   GRANT ALL PRIVILEGES ON reinvent_opn406.* TO 'opn406_user'@'localhost';
+    ```
+
+    ```sql
+    GRANT PROCESS ON *.* TO 'opn406_user'@'localhost';
+    ```
+   
+    ```sql
+    FLUSH PRIVILEGES;
+   ```
+   
+    ```bash
+    mycli -h 127.0.0.1 -P 3306 -u opn406_user -p opn406_password -D reinvent_opn406
+    ```
 
    Configure environment variables in the `.env` file
 
